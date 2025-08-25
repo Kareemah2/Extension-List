@@ -108,7 +108,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.title-btns {
+.filters {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -116,9 +116,7 @@ body {
   gap: 10px;
 }
 
-.btn-1,
-.btn-2,
-.btn-3 {
+.filter {
   color: var(--color-7);
   font-family: Arial, Helvetica, sans-serif;
   border: var(--color-11) 1px solid;
@@ -130,17 +128,18 @@ body {
   transition: 0.2s;
 }
 
-.btn-1 {
-  width: 50px;
+.filter.active {
+  background-color: var(--color-5); /* highlight color */
+  color: var(--color-8); /* text color in active state */
+  border: var(--color-5) 1px solid;
 }
 
-.btn-1:hover {
+.filter .active:hover {
   background-color: var(--color-5);
   box-shadow: rgb(3, 3, 3) px var(--color-5), 0 0 0 8px var(--color-8);
 }
 
-.btn-2:hover,
-.btn-3:hover {
+.filter:hover {
   border: var(--color-5) 1px solid;
 }
 
@@ -167,6 +166,15 @@ body {
   justify-content: space-between;
   background-color: var(--color-13);
 }
+/* .ext-list-content inactive,
+.ext-list-content active {
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--color-13);
+} */
 
 .ext-list-context {
   display: flex;
@@ -248,4 +256,133 @@ input:checked + .slider {
 }
 input:checked + .slider:before {
   transform: translateX(18px);
+}
+/* ===== MODAL STYLES ===== */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: var(--color-13);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 320px;
+  width: 90%;
+}
+
+.modal-content p {
+  margin-bottom: 20px;
+  color: var(--color-6);
+  font-family: Arial, sans-serif;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.modal-actions button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: Arial, sans-serif;
+}
+
+#cancel-btn {
+  background: var(--color-12);
+  color: var(--color-6);
+}
+
+#confirm-btn {
+  background: var(--color-5);
+  color: white;
+}
+
+/* ===== Responsive Layout ===== */
+
+/* Mobile devices (<= 600px) */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+  }
+
+  /* Header: keep logo + button inline, shrink padding */
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px 15px;
+  }
+
+  .header-logo img {
+    max-width: 120px;
+  }
+
+  /* Title and filters stack vertically */
+  .title-container {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  /* Center filters */
+  .filters {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .filter {
+    flex: 1 1 auto;
+    min-width: 80px;
+    padding: 10px 16px;
+    border-radius: 20px;
+  }
+
+  /* Cards: full width, stacked vertically */
+  .ext-lists-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .ext-list-content {
+    padding: 15px;
+    border-radius: 12px;
+  }
+
+  /* Buttons: easier to tap */
+  .ext-remove-btn {
+    width: 100px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+/* Tablets (601px - 991px) → show 2 cards per row */
+@media (min-width: 601px) and (max-width: 991px) {
+  .ext-lists-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Large screens (992px+) → 3+ cards per row */
+@media (min-width: 992px) {
+  .ext-lists-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }

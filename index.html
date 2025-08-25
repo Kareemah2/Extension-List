@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Extensions List</title>
     <link rel="stylesheet" href="style.css" />
-    <script  type="text/javascript" src="script.js" defer></script>
+    <script type="text/javascript" src="script.js" defer></script>
   </head>
-  <body >
+  <body>
     <div class="container">
       <header>
         <div class="header">
@@ -24,16 +24,16 @@
       <section class="title-container">
         <div class="title-text">
           <h1>Extensions List</h1>
-          </div>
-          <div class="title-btns">
-            <button class="btn-1">All</button>
-            <button class="btn-2">Active</button>
-            <button class="btn-3">Inactive</button>
-          </div>
-        </section>
-        
+        </div>
+        <div class="filters">
+          <button class="filter active">All</button>
+          <button class="filter">Active</button>
+          <button class="filter">Inactive</button>
+        </div>
+      </section>
+
       <section class="ext-lists-container">
-        <div class="ext-list-content">
+        <div class="ext-list-content active">
           <div class="container-title">
             <div class="ext-list-icon-1">
               <img src="./assets/images/logo-devlens.svg" alt="DevLens-logo" />
@@ -44,199 +44,12 @@
               </div>
               <div class="ext-list-text-1">
                 <p>
-                  Quickly inspects page layouts and visualize element boundaries.
+                  Quickly inspects page layouts and visualize element
+                  boundaries.
                 </p>
               </div>
             </div>
           </div>
-          <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-          <div class="container-title">
-          <div class="ext-list-icon-1">
-            <img src="./assets/images/logo-style-spy.svg" alt="StyleSpy-logo" />
-          </div>
-          <div class="ext-list-context">
-            <div class="ext-list-title-1">
-              <h3>StyleSpy</h3>
-            </div>
-            <div class="ext-list-text-1">
-              <p>Instantly analyze and copy CSS from any webpage element.</p>
-            </div>
-          </div>
-          </div>
-          <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-                src="./assets/images/logo-speed-boost.svg"
-                alt="SpeedBoost-logo"
-                />
-              </div>
-              <div class="ext-list-context">
-                <div class="ext-list-title-1">
-                  <h3>SpeedBoost</h3>
-                </div>
-                <div class="ext-list-text-1">
-                  <p>Optimize browser resource usage to accelerate page loading.</p>
-                </div>
-              </div>
-            </div>
-          <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-                src="./assets/images/logo-json-wizard.svg"
-                alt="JSONWizard-logo"
-                />
-              </div>
-              <div class="ext-list-context">
-                <div class="ext-list-title-1">
-                  <h3>JSONWizard</h3>
-                </div>
-                <div class="ext-list-text-1">
-                  <p>
-                    Formats, validates, and prettifies JSON responses in-browser.
-                  </p>
-                </div>
-              </div>
-            </div>
-              <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-                src="./assets/images/logo-tab-master-pro.svg"
-                alt="TabMaster-logo"
-                />
-              </div>
-              <div class="ext-list-context">
-                <div class="ext-list-title-1">
-                  <h3>TabMaster Pro</h3>
-                </div>
-                <div class="ext-list-text-1">
-                  <p>Organizes browser tabs into groups and sessions.</p>
-                </div>
-              </div>
-            </div>
-          <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-                src="./assets/images/logo-viewport-buddy.svg"
-                alt="ViewportBuddy-logo"
-                />
-              </div>
-              <div class="ext-list-context">
-                <div class="ext-list-title-1">
-                  <h3>ViewportBuddy</h3>
-                </div>
-                <div class="ext-list-text-1">
-                  <p>
-                    Simulates various screen resolutions directly within the
-                    browser.
-                  </p>
-                </div>
-              </div>
-            </div>
-          <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-                src="./assets/images/logo-markup-notes.svg"
-                alt="Markup Notes-logo"
-                />
-              </div>
-              <div class="ext-list-context">
-                <div class="ext-list-title-1">
-                  <h3>Markup Notes</h3>
-                </div>
-                <div class="ext-list-text-1">
-                  <p>
-                    Enables annotation and notes directly onto webpages for
-                    collaborative debugging.
-                  </p>
-                </div>
-              </div>
-            </div>
-          <div class="ext-list-buttons">
-            <button class="ext-remove-btn">Remove</button>
-            <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
-          </div>
-        </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-                src="./assets/images/logo-grid-guides.svg"
-                alt="GridGuides-logo"
-                />
-              </div>
-              <div class="ext-list-context">
-            <div class="ext-list-title-1">
-              <h3>GridGuides</h3>
-            </div>
-            <div class="ext-list-text-1">
-              <p>
-                Overlay customizable grids and alignment guides on any webpage.
-              </p>
-            </div>
-          </div>
-        </div>
           <div class="ext-list-buttons">
             <button class="ext-remove-btn">Remove</button>
             <label class="switch">
@@ -245,104 +58,288 @@
             </label>
           </div>
         </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-              src="./assets/images/logo-palette-picker.svg"
-              alt="Palette-Picker-logo"
-            />
-          </div>
-          <div class="ext-list-context">
-            <div class="ext-list-title-1">
-              <h3>Palette Picker</h3>
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-style-spy.svg"
+                alt="StyleSpy-logo"
+              />
             </div>
-            <div class="ext-list-text-1">
-              <p>Instantly extracts color palettes from any webpage.</p>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>StyleSpy</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>Instantly analyze and copy CSS from any webpage element.</p>
+              </div>
             </div>
           </div>
-        </div>
           <div class="ext-list-buttons">
             <button class="ext-remove-btn">Remove</button>
             <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
           </div>
         </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
+        <div class="ext-list-content inactive card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-speed-boost.svg"
+                alt="SpeedBoost-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>SpeedBoost</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>
+                  Optimize browser resource usage to accelerate page loading.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-json-wizard.svg"
+                alt="JSONWizard-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>JSONWizard</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>
+                  Formats, validates, and prettifies JSON responses in-browser.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-tab-master-pro.svg"
+                alt="TabMaster-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>TabMaster Pro</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>Organizes browser tabs into groups and sessions.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content inactive card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-viewport-buddy.svg"
+                alt="ViewportBuddy-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>ViewportBuddy</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>
+                  Simulates various screen resolutions directly within the
+                  browser.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-markup-notes.svg"
+                alt="Markup Notes-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>Markup Notes</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>
+                  Enables annotation and notes directly onto webpages for
+                  collaborative debugging.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content inactive card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-grid-guides.svg"
+                alt="GridGuides-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>GridGuides</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>
+                  Overlay customizable grids and alignment guides on any
+                  webpage.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-palette-picker.svg"
+                alt="Palette-Picker-logo"
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>Palette Picker</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>Instantly extracts color palettes from any webpage.</p>
+              </div>
+            </div>
+          </div>
+          <div class="ext-list-buttons">
+            <button class="ext-remove-btn">Remove</button>
+            <label class="switch">
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
                 src="./assets/images/logo-link-checker.svg"
                 alt="LinkChecker-logo"
-                />
+              />
+            </div>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>LinkChecker</h3>
               </div>
-              <div class="ext-list-context">
-                <div class="ext-list-title-1">
-                  <h3>LinkChecker</h3>
-                </div>
-                <div class="ext-list-text-1">
-                  <p>Scans and highlights broken links on any page.</p>
-                </div>
+              <div class="ext-list-text-1">
+                <p>Scans and highlights broken links on any page.</p>
               </div>
             </div>
+          </div>
           <div class="ext-list-buttons">
             <button class="ext-remove-btn">Remove</button>
             <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
           </div>
         </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
-              src="./assets/images/logo-dom-snapshot.svg"
-              alt="DOM Snapshot-logo"
-            />
-          </div>
-          <div class="ext-list-context">
-            <div class="ext-list-title-1">
-              <h3>DOM Snapshot</h3>
+        <div class="ext-list-content inactive card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
+                src="./assets/images/logo-dom-snapshot.svg"
+                alt="DOM Snapshot-logo"
+              />
             </div>
-            <div class="ext-list-text-1">
-              <p>Capture and export DOM structures quickly.</p>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>DOM Snapshot</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>Capture and export DOM structures quickly.</p>
+              </div>
             </div>
           </div>
-        </div>
           <div class="ext-list-buttons">
             <button class="ext-remove-btn">Remove</button>
             <label class="switch">
-            <input type="checkbox" checked />
-            <span class="slider"></span>
-          </label>
+              <input type="checkbox" checked />
+              <span class="slider"></span>
+            </label>
           </div>
         </div>
-        <div class="ext-list-content">
-            <div class="container-title">
-
-              <div class="ext-list-icon-1">
-                <img
+        <div class="ext-list-content active card">
+          <div class="container-title">
+            <div class="ext-list-icon-1">
+              <img
                 src="./assets/images/logo-console-plus.svg"
                 alt="ConsolePlus-logo"
-            />
-          </div>
-          <div class="ext-list-context">
-            <div class="ext-list-title-1">
-              <h3>ConsolePlus</h3>
+              />
             </div>
-            <div class="ext-list-text-1">
-              <p>
-                Enhanced developer cosole with advanced filtering and logging.
-              </p>
+            <div class="ext-list-context">
+              <div class="ext-list-title-1">
+                <h3>ConsolePlus</h3>
+              </div>
+              <div class="ext-list-text-1">
+                <p>
+                  Enhanced developer cosole with advanced filtering and logging.
+                </p>
+              </div>
             </div>
           </div>
-        </div>
           <div class="ext-list-buttons">
             <button class="ext-remove-btn">Remove</button>
             <label class="switch">
@@ -353,6 +350,15 @@
         </div>
       </section>
     </div>
-  </div>
+    <!-- Confirmation Modal -->
+    <div id="confirm-modal" class="modal hidden">
+      <div class="modal-content">
+        <p>Are you sure you want to remove this extension?</p>
+        <div class="modal-actions">
+          <button id="cancel-btn">Cancel</button>
+          <button id="confirm-btn">Remove</button>
+        </div>
+      </div>
+    </div>
   </body>
 </html>

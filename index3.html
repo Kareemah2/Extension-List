@@ -151,6 +151,7 @@
     </section>
 
     <main class="extensions-grid">
+      <!-- Card 1 -->
       <div class="extension-card active">
         <div class="card-header">
           <img src="icons/devlens.svg" alt="DevLens" />
@@ -170,6 +171,7 @@
         </div>
       </div>
 
+      <!-- Card 2 -->
       <div class="extension-card active">
         <div class="card-header">
           <img src="icons/stylespy.svg" alt="StyleSpy" />
@@ -187,6 +189,7 @@
         </div>
       </div>
 
+      <!-- Card 3 -->
       <div class="extension-card inactive">
         <div class="card-header">
           <img src="icons/speedboost.svg" alt="SpeedBoost" />
@@ -204,7 +207,167 @@
         </div>
       </div>
 
-      <!-- Repeat for other extensions as in your image -->
+      <!-- Card 4 -->
+      <div class="extension-card active">
+        <div class="card-header">
+          <img src="icons/colorpicker.svg" alt="ColorPicker" />
+          <div>
+            <h3>ColorPicker</h3>
+            <p>Easily grab and copy colors from any pixel on the screen.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="extension-card inactive">
+        <div class="card-header">
+          <img src="icons/adblocker.svg" alt="AdBlocker" />
+          <div>
+            <h3>AdBlocker</h3>
+            <p>Blocks intrusive ads and enhances your browsing experience.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="extension-card active">
+        <div class="card-header">
+          <img src="icons/grammarpro.svg" alt="GrammarPro" />
+          <div>
+            <h3>GrammarPro</h3>
+            <p>Advanced grammar and spell checking while you type.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="extension-card inactive">
+        <div class="card-header">
+          <img src="icons/darkreader.svg" alt="DarkReader" />
+          <div>
+            <h3>DarkReader</h3>
+            <p>Applies a dark theme to every website you visit.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="extension-card active">
+        <div class="card-header">
+          <img src="icons/translatex.svg" alt="TranslateX" />
+          <div>
+            <h3>TranslateX</h3>
+            <p>Instantly translate text across dozens of languages.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="extension-card inactive">
+        <div class="card-header">
+          <img src="icons/notekeeper.svg" alt="NoteKeeper" />
+          <div>
+            <h3>NoteKeeper</h3>
+            <p>Save quick notes and snippets directly in your browser.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="extension-card active">
+        <div class="card-header">
+          <img src="icons/passwordsafe.svg" alt="PasswordSafe" />
+          <div>
+            <h3>PasswordSafe</h3>
+            <p>Securely store and autofill your passwords across sites.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 11 -->
+      <div class="extension-card inactive">
+        <div class="card-header">
+          <img src="icons/weathernow.svg" alt="WeatherNow" />
+          <div>
+            <h3>WeatherNow</h3>
+            <p>Check live weather conditions right from your browser.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="extension-card active">
+        <div class="card-header">
+          <img src="icons/screenshotit.svg" alt="ScreenShotIt" />
+          <div>
+            <h3>ScreenShotIt</h3>
+            <p>Capture full or partial screenshots of webpages instantly.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <button class="remove-btn">Remove</button>
+          <label class="switch">
+            <input type="checkbox" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
     </main>
 
     <script>
@@ -236,6 +399,20 @@
                 : "none";
             }
           });
+        });
+      });
+
+      // Toggle switch functionality
+      document.querySelectorAll(".switch input").forEach((toggle) => {
+        toggle.addEventListener("change", () => {
+          const card = toggle.closest(".extension-card");
+          if (toggle.checked) {
+            card.classList.add("active");
+            card.classList.remove("inactive");
+          } else {
+            card.classList.add("inactive");
+            card.classList.remove("active");
+          }
         });
       });
     </script>
